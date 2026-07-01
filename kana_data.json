@@ -1,0 +1,1262 @@
+[
+  {
+    "kana": "あ",
+    "romaji": "a",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "い",
+    "romaji": "i",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "う",
+    "romaji": "u",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "え",
+    "romaji": "e",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "お",
+    "romaji": "o",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "か",
+    "romaji": "ka",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "き",
+    "romaji": "ki",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "く",
+    "romaji": "ku",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "け",
+    "romaji": "ke",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "こ",
+    "romaji": "ko",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "さ",
+    "romaji": "sa",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "し",
+    "romaji": "shi",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "す",
+    "romaji": "su",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "せ",
+    "romaji": "se",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "そ",
+    "romaji": "so",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "た",
+    "romaji": "ta",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "ち",
+    "romaji": "chi",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "つ",
+    "romaji": "tsu",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "て",
+    "romaji": "te",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "と",
+    "romaji": "to",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "な",
+    "romaji": "na",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "に",
+    "romaji": "ni",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "ぬ",
+    "romaji": "nu",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "ね",
+    "romaji": "ne",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "の",
+    "romaji": "no",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "は",
+    "romaji": "ha",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "ひ",
+    "romaji": "hi",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "ふ",
+    "romaji": "fu",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "へ",
+    "romaji": "he",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "ほ",
+    "romaji": "ho",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "ま",
+    "romaji": "ma",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "み",
+    "romaji": "mi",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "む",
+    "romaji": "mu",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "め",
+    "romaji": "me",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "も",
+    "romaji": "mo",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "や",
+    "romaji": "ya",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "ゆ",
+    "romaji": "yu",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "よ",
+    "romaji": "yo",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "ら",
+    "romaji": "ra",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "り",
+    "romaji": "ri",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "る",
+    "romaji": "ru",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "れ",
+    "romaji": "re",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "ろ",
+    "romaji": "ro",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "わ",
+    "romaji": "wa",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "を",
+    "romaji": "wo",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "ん",
+    "romaji": "n",
+    "script": "hiragana",
+    "category": "basic"
+  },
+  {
+    "kana": "が",
+    "romaji": "ga",
+    "script": "hiragana",
+    "category": "dakuten"
+  },
+  {
+    "kana": "ぎ",
+    "romaji": "gi",
+    "script": "hiragana",
+    "category": "dakuten"
+  },
+  {
+    "kana": "ぐ",
+    "romaji": "gu",
+    "script": "hiragana",
+    "category": "dakuten"
+  },
+  {
+    "kana": "げ",
+    "romaji": "ge",
+    "script": "hiragana",
+    "category": "dakuten"
+  },
+  {
+    "kana": "ご",
+    "romaji": "go",
+    "script": "hiragana",
+    "category": "dakuten"
+  },
+  {
+    "kana": "ざ",
+    "romaji": "za",
+    "script": "hiragana",
+    "category": "dakuten"
+  },
+  {
+    "kana": "じ",
+    "romaji": "ji",
+    "script": "hiragana",
+    "category": "dakuten"
+  },
+  {
+    "kana": "ず",
+    "romaji": "zu",
+    "script": "hiragana",
+    "category": "dakuten"
+  },
+  {
+    "kana": "ぜ",
+    "romaji": "ze",
+    "script": "hiragana",
+    "category": "dakuten"
+  },
+  {
+    "kana": "ぞ",
+    "romaji": "zo",
+    "script": "hiragana",
+    "category": "dakuten"
+  },
+  {
+    "kana": "だ",
+    "romaji": "da",
+    "script": "hiragana",
+    "category": "dakuten"
+  },
+  {
+    "kana": "ぢ",
+    "romaji": "ji",
+    "script": "hiragana",
+    "category": "dakuten"
+  },
+  {
+    "kana": "づ",
+    "romaji": "zu",
+    "script": "hiragana",
+    "category": "dakuten"
+  },
+  {
+    "kana": "で",
+    "romaji": "de",
+    "script": "hiragana",
+    "category": "dakuten"
+  },
+  {
+    "kana": "ど",
+    "romaji": "do",
+    "script": "hiragana",
+    "category": "dakuten"
+  },
+  {
+    "kana": "ば",
+    "romaji": "ba",
+    "script": "hiragana",
+    "category": "dakuten"
+  },
+  {
+    "kana": "び",
+    "romaji": "bi",
+    "script": "hiragana",
+    "category": "dakuten"
+  },
+  {
+    "kana": "ぶ",
+    "romaji": "bu",
+    "script": "hiragana",
+    "category": "dakuten"
+  },
+  {
+    "kana": "べ",
+    "romaji": "be",
+    "script": "hiragana",
+    "category": "dakuten"
+  },
+  {
+    "kana": "ぼ",
+    "romaji": "bo",
+    "script": "hiragana",
+    "category": "dakuten"
+  },
+  {
+    "kana": "ぱ",
+    "romaji": "pa",
+    "script": "hiragana",
+    "category": "handakuten"
+  },
+  {
+    "kana": "ぴ",
+    "romaji": "pi",
+    "script": "hiragana",
+    "category": "handakuten"
+  },
+  {
+    "kana": "ぷ",
+    "romaji": "pu",
+    "script": "hiragana",
+    "category": "handakuten"
+  },
+  {
+    "kana": "ぺ",
+    "romaji": "pe",
+    "script": "hiragana",
+    "category": "handakuten"
+  },
+  {
+    "kana": "ぽ",
+    "romaji": "po",
+    "script": "hiragana",
+    "category": "handakuten"
+  },
+  {
+    "kana": "きゃ",
+    "romaji": "kya",
+    "script": "hiragana",
+    "category": "combo"
+  },
+  {
+    "kana": "きゅ",
+    "romaji": "kyu",
+    "script": "hiragana",
+    "category": "combo"
+  },
+  {
+    "kana": "きょ",
+    "romaji": "kyo",
+    "script": "hiragana",
+    "category": "combo"
+  },
+  {
+    "kana": "しゃ",
+    "romaji": "sha",
+    "script": "hiragana",
+    "category": "combo"
+  },
+  {
+    "kana": "しゅ",
+    "romaji": "shu",
+    "script": "hiragana",
+    "category": "combo"
+  },
+  {
+    "kana": "しょ",
+    "romaji": "sho",
+    "script": "hiragana",
+    "category": "combo"
+  },
+  {
+    "kana": "ちゃ",
+    "romaji": "cha",
+    "script": "hiragana",
+    "category": "combo"
+  },
+  {
+    "kana": "ちゅ",
+    "romaji": "chu",
+    "script": "hiragana",
+    "category": "combo"
+  },
+  {
+    "kana": "ちょ",
+    "romaji": "cho",
+    "script": "hiragana",
+    "category": "combo"
+  },
+  {
+    "kana": "にゃ",
+    "romaji": "nya",
+    "script": "hiragana",
+    "category": "combo"
+  },
+  {
+    "kana": "にゅ",
+    "romaji": "nyu",
+    "script": "hiragana",
+    "category": "combo"
+  },
+  {
+    "kana": "にょ",
+    "romaji": "nyo",
+    "script": "hiragana",
+    "category": "combo"
+  },
+  {
+    "kana": "ひゃ",
+    "romaji": "hya",
+    "script": "hiragana",
+    "category": "combo"
+  },
+  {
+    "kana": "ひゅ",
+    "romaji": "hyu",
+    "script": "hiragana",
+    "category": "combo"
+  },
+  {
+    "kana": "ひょ",
+    "romaji": "hyo",
+    "script": "hiragana",
+    "category": "combo"
+  },
+  {
+    "kana": "みゃ",
+    "romaji": "mya",
+    "script": "hiragana",
+    "category": "combo"
+  },
+  {
+    "kana": "みゅ",
+    "romaji": "myu",
+    "script": "hiragana",
+    "category": "combo"
+  },
+  {
+    "kana": "みょ",
+    "romaji": "myo",
+    "script": "hiragana",
+    "category": "combo"
+  },
+  {
+    "kana": "りゃ",
+    "romaji": "rya",
+    "script": "hiragana",
+    "category": "combo"
+  },
+  {
+    "kana": "りゅ",
+    "romaji": "ryu",
+    "script": "hiragana",
+    "category": "combo"
+  },
+  {
+    "kana": "りょ",
+    "romaji": "ryo",
+    "script": "hiragana",
+    "category": "combo"
+  },
+  {
+    "kana": "ぎゃ",
+    "romaji": "gya",
+    "script": "hiragana",
+    "category": "combo"
+  },
+  {
+    "kana": "ぎゅ",
+    "romaji": "gyu",
+    "script": "hiragana",
+    "category": "combo"
+  },
+  {
+    "kana": "ぎょ",
+    "romaji": "gyo",
+    "script": "hiragana",
+    "category": "combo"
+  },
+  {
+    "kana": "じゃ",
+    "romaji": "ja",
+    "script": "hiragana",
+    "category": "combo"
+  },
+  {
+    "kana": "じゅ",
+    "romaji": "ju",
+    "script": "hiragana",
+    "category": "combo"
+  },
+  {
+    "kana": "じょ",
+    "romaji": "jo",
+    "script": "hiragana",
+    "category": "combo"
+  },
+  {
+    "kana": "びゃ",
+    "romaji": "bya",
+    "script": "hiragana",
+    "category": "combo"
+  },
+  {
+    "kana": "びゅ",
+    "romaji": "byu",
+    "script": "hiragana",
+    "category": "combo"
+  },
+  {
+    "kana": "びょ",
+    "romaji": "byo",
+    "script": "hiragana",
+    "category": "combo"
+  },
+  {
+    "kana": "ぴゃ",
+    "romaji": "pya",
+    "script": "hiragana",
+    "category": "combo"
+  },
+  {
+    "kana": "ぴゅ",
+    "romaji": "pyu",
+    "script": "hiragana",
+    "category": "combo"
+  },
+  {
+    "kana": "ぴょ",
+    "romaji": "pyo",
+    "script": "hiragana",
+    "category": "combo"
+  },
+  {
+    "kana": "っ",
+    "romaji": "small tsu",
+    "script": "hiragana",
+    "category": "small"
+  },
+  {
+    "kana": "ア",
+    "romaji": "a",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "イ",
+    "romaji": "i",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "ウ",
+    "romaji": "u",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "エ",
+    "romaji": "e",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "オ",
+    "romaji": "o",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "カ",
+    "romaji": "ka",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "キ",
+    "romaji": "ki",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "ク",
+    "romaji": "ku",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "ケ",
+    "romaji": "ke",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "コ",
+    "romaji": "ko",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "サ",
+    "romaji": "sa",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "シ",
+    "romaji": "shi",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "ス",
+    "romaji": "su",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "セ",
+    "romaji": "se",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "ソ",
+    "romaji": "so",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "タ",
+    "romaji": "ta",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "チ",
+    "romaji": "chi",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "ツ",
+    "romaji": "tsu",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "テ",
+    "romaji": "te",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "ト",
+    "romaji": "to",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "ナ",
+    "romaji": "na",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "ニ",
+    "romaji": "ni",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "ヌ",
+    "romaji": "nu",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "ネ",
+    "romaji": "ne",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "ノ",
+    "romaji": "no",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "ハ",
+    "romaji": "ha",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "ヒ",
+    "romaji": "hi",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "フ",
+    "romaji": "fu",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "ヘ",
+    "romaji": "he",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "ホ",
+    "romaji": "ho",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "マ",
+    "romaji": "ma",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "ミ",
+    "romaji": "mi",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "ム",
+    "romaji": "mu",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "メ",
+    "romaji": "me",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "モ",
+    "romaji": "mo",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "ヤ",
+    "romaji": "ya",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "ユ",
+    "romaji": "yu",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "ヨ",
+    "romaji": "yo",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "ラ",
+    "romaji": "ra",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "リ",
+    "romaji": "ri",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "ル",
+    "romaji": "ru",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "レ",
+    "romaji": "re",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "ロ",
+    "romaji": "ro",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "ワ",
+    "romaji": "wa",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "ヲ",
+    "romaji": "wo",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "ン",
+    "romaji": "n",
+    "script": "katakana",
+    "category": "basic"
+  },
+  {
+    "kana": "ガ",
+    "romaji": "ga",
+    "script": "katakana",
+    "category": "dakuten"
+  },
+  {
+    "kana": "ギ",
+    "romaji": "gi",
+    "script": "katakana",
+    "category": "dakuten"
+  },
+  {
+    "kana": "グ",
+    "romaji": "gu",
+    "script": "katakana",
+    "category": "dakuten"
+  },
+  {
+    "kana": "ゲ",
+    "romaji": "ge",
+    "script": "katakana",
+    "category": "dakuten"
+  },
+  {
+    "kana": "ゴ",
+    "romaji": "go",
+    "script": "katakana",
+    "category": "dakuten"
+  },
+  {
+    "kana": "ザ",
+    "romaji": "za",
+    "script": "katakana",
+    "category": "dakuten"
+  },
+  {
+    "kana": "ジ",
+    "romaji": "ji",
+    "script": "katakana",
+    "category": "dakuten"
+  },
+  {
+    "kana": "ズ",
+    "romaji": "zu",
+    "script": "katakana",
+    "category": "dakuten"
+  },
+  {
+    "kana": "ゼ",
+    "romaji": "ze",
+    "script": "katakana",
+    "category": "dakuten"
+  },
+  {
+    "kana": "ゾ",
+    "romaji": "zo",
+    "script": "katakana",
+    "category": "dakuten"
+  },
+  {
+    "kana": "ダ",
+    "romaji": "da",
+    "script": "katakana",
+    "category": "dakuten"
+  },
+  {
+    "kana": "ヂ",
+    "romaji": "ji",
+    "script": "katakana",
+    "category": "dakuten"
+  },
+  {
+    "kana": "ヅ",
+    "romaji": "zu",
+    "script": "katakana",
+    "category": "dakuten"
+  },
+  {
+    "kana": "デ",
+    "romaji": "de",
+    "script": "katakana",
+    "category": "dakuten"
+  },
+  {
+    "kana": "ド",
+    "romaji": "do",
+    "script": "katakana",
+    "category": "dakuten"
+  },
+  {
+    "kana": "バ",
+    "romaji": "ba",
+    "script": "katakana",
+    "category": "dakuten"
+  },
+  {
+    "kana": "ビ",
+    "romaji": "bi",
+    "script": "katakana",
+    "category": "dakuten"
+  },
+  {
+    "kana": "ブ",
+    "romaji": "bu",
+    "script": "katakana",
+    "category": "dakuten"
+  },
+  {
+    "kana": "ベ",
+    "romaji": "be",
+    "script": "katakana",
+    "category": "dakuten"
+  },
+  {
+    "kana": "ボ",
+    "romaji": "bo",
+    "script": "katakana",
+    "category": "dakuten"
+  },
+  {
+    "kana": "パ",
+    "romaji": "pa",
+    "script": "katakana",
+    "category": "handakuten"
+  },
+  {
+    "kana": "ピ",
+    "romaji": "pi",
+    "script": "katakana",
+    "category": "handakuten"
+  },
+  {
+    "kana": "プ",
+    "romaji": "pu",
+    "script": "katakana",
+    "category": "handakuten"
+  },
+  {
+    "kana": "ペ",
+    "romaji": "pe",
+    "script": "katakana",
+    "category": "handakuten"
+  },
+  {
+    "kana": "ポ",
+    "romaji": "po",
+    "script": "katakana",
+    "category": "handakuten"
+  },
+  {
+    "kana": "キャ",
+    "romaji": "kya",
+    "script": "katakana",
+    "category": "combo"
+  },
+  {
+    "kana": "キュ",
+    "romaji": "kyu",
+    "script": "katakana",
+    "category": "combo"
+  },
+  {
+    "kana": "キョ",
+    "romaji": "kyo",
+    "script": "katakana",
+    "category": "combo"
+  },
+  {
+    "kana": "シャ",
+    "romaji": "sha",
+    "script": "katakana",
+    "category": "combo"
+  },
+  {
+    "kana": "シュ",
+    "romaji": "shu",
+    "script": "katakana",
+    "category": "combo"
+  },
+  {
+    "kana": "ショ",
+    "romaji": "sho",
+    "script": "katakana",
+    "category": "combo"
+  },
+  {
+    "kana": "チャ",
+    "romaji": "cha",
+    "script": "katakana",
+    "category": "combo"
+  },
+  {
+    "kana": "チュ",
+    "romaji": "chu",
+    "script": "katakana",
+    "category": "combo"
+  },
+  {
+    "kana": "チョ",
+    "romaji": "cho",
+    "script": "katakana",
+    "category": "combo"
+  },
+  {
+    "kana": "ニャ",
+    "romaji": "nya",
+    "script": "katakana",
+    "category": "combo"
+  },
+  {
+    "kana": "ニュ",
+    "romaji": "nyu",
+    "script": "katakana",
+    "category": "combo"
+  },
+  {
+    "kana": "ニョ",
+    "romaji": "nyo",
+    "script": "katakana",
+    "category": "combo"
+  },
+  {
+    "kana": "ヒャ",
+    "romaji": "hya",
+    "script": "katakana",
+    "category": "combo"
+  },
+  {
+    "kana": "ヒュ",
+    "romaji": "hyu",
+    "script": "katakana",
+    "category": "combo"
+  },
+  {
+    "kana": "ヒョ",
+    "romaji": "hyo",
+    "script": "katakana",
+    "category": "combo"
+  },
+  {
+    "kana": "ミャ",
+    "romaji": "mya",
+    "script": "katakana",
+    "category": "combo"
+  },
+  {
+    "kana": "ミュ",
+    "romaji": "myu",
+    "script": "katakana",
+    "category": "combo"
+  },
+  {
+    "kana": "ミョ",
+    "romaji": "myo",
+    "script": "katakana",
+    "category": "combo"
+  },
+  {
+    "kana": "リャ",
+    "romaji": "rya",
+    "script": "katakana",
+    "category": "combo"
+  },
+  {
+    "kana": "リュ",
+    "romaji": "ryu",
+    "script": "katakana",
+    "category": "combo"
+  },
+  {
+    "kana": "リョ",
+    "romaji": "ryo",
+    "script": "katakana",
+    "category": "combo"
+  },
+  {
+    "kana": "ギャ",
+    "romaji": "gya",
+    "script": "katakana",
+    "category": "combo"
+  },
+  {
+    "kana": "ギュ",
+    "romaji": "gyu",
+    "script": "katakana",
+    "category": "combo"
+  },
+  {
+    "kana": "ギョ",
+    "romaji": "gyo",
+    "script": "katakana",
+    "category": "combo"
+  },
+  {
+    "kana": "ジャ",
+    "romaji": "ja",
+    "script": "katakana",
+    "category": "combo"
+  },
+  {
+    "kana": "ジュ",
+    "romaji": "ju",
+    "script": "katakana",
+    "category": "combo"
+  },
+  {
+    "kana": "ジョ",
+    "romaji": "jo",
+    "script": "katakana",
+    "category": "combo"
+  },
+  {
+    "kana": "ビャ",
+    "romaji": "bya",
+    "script": "katakana",
+    "category": "combo"
+  },
+  {
+    "kana": "ビュ",
+    "romaji": "byu",
+    "script": "katakana",
+    "category": "combo"
+  },
+  {
+    "kana": "ビョ",
+    "romaji": "byo",
+    "script": "katakana",
+    "category": "combo"
+  },
+  {
+    "kana": "ピャ",
+    "romaji": "pya",
+    "script": "katakana",
+    "category": "combo"
+  },
+  {
+    "kana": "ピュ",
+    "romaji": "pyu",
+    "script": "katakana",
+    "category": "combo"
+  },
+  {
+    "kana": "ピョ",
+    "romaji": "pyo",
+    "script": "katakana",
+    "category": "combo"
+  },
+  {
+    "kana": "ッ",
+    "romaji": "small tsu",
+    "script": "katakana",
+    "category": "small"
+  }
+]
